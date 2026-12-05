@@ -72,9 +72,9 @@ export default function LetterCarousel() {
             <div className="absolute bottom-12 left-10 h-3 w-3 rounded-full bg-[#f6c648] shadow-[0_0_24px_8px_rgba(246,198,72,.28)] motion-safe:animate-pulse" aria-hidden="true" />
             <div className="absolute inset-y-0 left-0 z-[1] hidden w-24 bg-gradient-to-r from-white/80 to-transparent md:block" />
             <Image src={slides[currentSlide].image} alt={slides[currentSlide].imageAlt} fill priority={currentSlide === 0} sizes="(max-width: 768px) 100vw, 55vw" className="z-[1] object-contain p-3 motion-safe:animate-[hero-float_7s_ease-in-out_infinite] sm:p-6 md:p-8" />
-            <div className="absolute bottom-5 right-5 rounded-2xl border border-white/70 bg-white/90 px-4 py-3 shadow-lg backdrop-blur sm:bottom-8 sm:right-8">
+            {/* <div className="absolute bottom-5 right-5 rounded-2xl border border-white/70 bg-white/90 px-4 py-3 shadow-lg backdrop-blur sm:bottom-8 sm:right-8">
               <span className="block text-[10px] font-bold uppercase tracking-[.14em] text-slate-500">SkillKwiz promise</span><span className="mt-1 block text-sm font-semibold text-[#123e78]">Fair. Secure. Verified.</span>
-            </div>
+            </div> */}
           </div>
         </div>
 

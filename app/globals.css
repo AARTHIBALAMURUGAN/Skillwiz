@@ -152,3 +152,16 @@ html {
   }
 }
 
+
+/* Light, consistent styling for the multi-step services workspace. */
+.services-flow label { color: #334155; }
+.services-flow input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+.services-flow select,
+.services-flow textarea {
+  color: #0f172a !important;
+  background-color: #fff !important;
+  border-color: #cbd5e1 !important;
+}
+.services-flow input::placeholder,
+.services-flow textarea::placeholder { color: #94a3b8 !important; }
+.services-flow .service-panel { color: #0f172a; }

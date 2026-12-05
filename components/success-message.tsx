@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { CheckCircle } from "lucide-react";
 
@@ -16,7 +16,7 @@ export default function SuccessMessage({
   onContinue,
 }: SuccessMessageProps) {
   return (
-    <div className="text-center text-white">
+    <div className="text-center text-slate-900">
       <div className="flex justify-center mb-6">
         <div className="w-20 h-20 rounded-full bg-green-500/20 flex items-center justify-center">
           <CheckCircle className="w-12 h-12 text-green-500" />
@@ -24,11 +24,11 @@ export default function SuccessMessage({
       </div>
 
       <h2 className="text-3xl font-semibold mb-4">{title}</h2>
-      <p className="text-gray-300 mb-8 max-w-md mx-auto">{message}</p>
+      <p className="text-slate-600 mb-8 max-w-md mx-auto">{message}</p>
 
       <button
         onClick={onContinue}
-        className="px-10 py-3 rounded-md bg-gradient-to-r from-[#4ECDC4] to-[#2d8a84] text-white hover:opacity-90 font-medium"
+        className="px-10 py-3 rounded-md bg-gradient-to-r from-[#f73e5d] to-[#dd2d4c] text-white hover:opacity-90 font-medium"
       >
         {buttonText}
       </button>

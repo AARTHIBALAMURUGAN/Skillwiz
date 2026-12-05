@@ -4,6 +4,7 @@ import { useState } from "react";
 
 export default function BlogPage() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
+  const [downloadingIndex, setDownloadingIndex] = useState<number | null>(null);
 
   const indicatorClasses = (index: number) =>
     `h-1.5 rounded-full transition-all duration-300 ${
@@ -26,6 +27,7 @@ export default function BlogPage() {
       title: "Soft Skills vs. Hard Skills: What Matters More?",
       subtitle: "The Difference Between Soft and Hard Skills",
     },
+  
   ];
   return (
     <>
@@ -41,12 +43,7 @@ export default function BlogPage() {
               success...
             </p>
 
-            {/* Indicators */}
-            <div className="flex justify-center gap-2 mb-10">
-              {blogPosts.map((_, index) => (
-                <div key={index} className={indicatorClasses(index)} />
-              ))}
-            </div>
+            
 
             {/* Featured Blog Posts */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -70,11 +67,11 @@ export default function BlogPage() {
                   <a
                     href="/api/downloads/blog-sample"
                     download
-                    onClick={(event) => event.stopPropagation()}
+                    onClick={(event) => { event.stopPropagation(); setDownloadingIndex(index); window.setTimeout(() => setDownloadingIndex((current) => current === index ? null : current), 2200); }}
                     className="w-fit text-sm font-semibold text-[#00418d] underline decoration-blue-300 underline-offset-4 transition hover:text-[#f73e5d] hover:decoration-[#f73e5d] focus-visible:rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-700"
                     aria-label={`Download a sample article for ${post.title}`}
                   >
-                    {post.subtitle}
+                    {downloadingIndex === index ? "Downloading PDF…" : post.subtitle}
                   </a>
                 </div>
               ))}

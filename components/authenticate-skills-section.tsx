@@ -29,8 +29,10 @@ function ImagePair({ images, side }: { images: typeof leftImages; side: "left" |
 
 export default function AuthenticateSkillsSection() {
   return (
-    <section className="overflow-hidden bg-white py-14 sm:py-20">
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+    <section className="relative overflow-hidden bg-[radial-gradient(ellipse_at_50%_45%,_#fff_0%,_#f2f7fd_62%,_#eaf2fb_100%)] py-14 sm:py-20">
+      <div aria-hidden="true" className="pointer-events-none absolute -left-28 top-12 h-72 w-72 rounded-full bg-blue-200/30 blur-3xl" />
+      <div aria-hidden="true" className="pointer-events-none absolute -right-24 bottom-0 h-72 w-72 rounded-full bg-rose-100/60 blur-3xl" />
+      <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid items-center gap-8 md:grid-cols-[1fr_1.05fr_1fr] md:gap-9 lg:gap-12">
           <div className="order-2 md:order-1"><ImagePair images={leftImages} side="left" /></div>
 

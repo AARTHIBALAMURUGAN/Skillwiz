@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { Search, MapPin, Download, X } from "lucide-react";
@@ -63,29 +63,29 @@ export default function EmployerCandidateList() {
   ];
 
   return (
-    <div className="text-white">
+    <div className="text-slate-800">
       {/* Search Bar */}
-      <div className="bg-[#1a2b4a] rounded-full overflow-hidden mb-6">
+      <div className="bg-white border border-slate-200 rounded-2xl overflow-hidden mb-6 shadow-sm">
         <div className="grid grid-cols-4">
-          <div className="col-span-1 flex items-center px-4 py-3 border-r border-gray-600">
+          <div className="col-span-1 flex items-center px-4 py-3 border-r border-slate-200">
             <Search className="w-5 h-5 mr-2 text-gray-400" />
             <input
               type="text"
               placeholder="Candidate Email ID/Phone/Skill"
-              className="bg-transparent w-full focus:outline-none text-white"
+              className="bg-transparent w-full focus:outline-none text-slate-800"
             />
           </div>
-          <div className="flex items-center px-4 py-3 border-r border-gray-600">
+          <div className="flex items-center px-4 py-3 border-r border-slate-200">
             <MapPin className="w-5 h-5 mr-2 text-gray-400" />
             <input
               type="text"
               placeholder="Location"
-              className="bg-transparent w-full focus:outline-none text-white"
+              className="bg-transparent w-full focus:outline-none text-slate-800"
             />
           </div>
-          <div className="flex items-center px-4 py-3 border-r border-gray-600">
+          <div className="flex items-center px-4 py-3 border-r border-slate-200">
             <div className="relative w-full">
-              <select className="w-full bg-transparent appearance-none focus:outline-none text-white">
+              <select className="w-full bg-transparent appearance-none focus:outline-none text-slate-800">
                 <option value="">Job Family</option>
                 <option value="software">Software Development</option>
                 <option value="data">Data Science</option>
@@ -93,7 +93,7 @@ export default function EmployerCandidateList() {
               </select>
               <div className="absolute inset-y-0 right-0 flex items-center px-2 pointer-events-none">
                 <svg
-                  className="w-5 h-5 text-white"
+                  className="w-5 h-5 text-slate-800"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -110,8 +110,8 @@ export default function EmployerCandidateList() {
             </div>
           </div>
           <div className="flex items-center justify-between px-4 py-3">
-            <button className="text-white hover:text-gray-300">Clear</button>
-            <button className="bg-[#00bcd4] text-white px-6 py-1 rounded-full hover:bg-[#00a5bb]">
+            <button className="text-slate-600 hover:text-blue-800">Clear</button>
+            <button className="bg-blue-800 text-white px-6 py-1 rounded-full hover:bg-[#00a5bb]">
               Search
             </button>
           </div>
@@ -121,10 +121,10 @@ export default function EmployerCandidateList() {
       <div className="grid grid-cols-4 gap-6">
         {/* Filter Section */}
         <div className="col-span-1">
-          <div className="bg-[#4a63b3] rounded-lg overflow-hidden">
-            <div className="bg-[#4a63b3] p-4 text-xl font-medium">Filter</div>
+          <div className="bg-blue-50 text-slate-800 rounded-lg overflow-hidden">
+            <div className="bg-blue-50 text-slate-800 p-4 text-xl font-medium">Filter</div>
 
-            <div className="border-t border-blue-400 p-4">
+            <div className="border-t border-slate-200 p-4">
               <h3 className="text-lg mb-3">Gender</h3>
               <div className="space-y-2">
                 <div className="flex items-center">
@@ -162,7 +162,7 @@ export default function EmployerCandidateList() {
               </div>
             </div>
 
-            <div className="border-t border-blue-400 p-4">
+            <div className="border-t border-slate-200 p-4">
               <h3 className="text-lg mb-3">Skills</h3>
               <div className="space-y-2">
                 <div className="flex items-center">
@@ -213,11 +213,11 @@ export default function EmployerCandidateList() {
         {/* Candidate List */}
         <div className="col-span-3 space-y-4">
           {candidates.map((candidate) => (
-            <div key={candidate.id} className="bg-[#4a63b3]/80 rounded-lg p-4">
+            <div key={candidate.id} className="bg-blue-50 text-slate-800/80 rounded-lg p-4">
               <div className="flex items-center justify-between">
                 <div className="flex items-center">
                   <div
-                    className={`w-12 h-12 rounded-full ${candidate.color} flex items-center justify-center text-white text-2xl font-bold mr-4`}
+                    className={`w-12 h-12 rounded-full ${candidate.color} flex items-center justify-center text-slate-800 text-2xl font-bold mr-4`}
                   >
                     {candidate.initial}
                   </div>
@@ -240,7 +240,7 @@ export default function EmployerCandidateList() {
                     </div>
                   </div>
                 </div>
-                <button onClick={() => setActiveCandidateId(candidate.id)} className="bg-[#00bcd4] text-white px-4 py-2 rounded-lg hover:bg-[#00a5bb]">
+                <button onClick={() => setActiveCandidateId(candidate.id)} className="bg-blue-800 text-white px-4 py-2 rounded-lg hover:bg-[#00a5bb]">
                   View Report
                 </button>
               </div>
@@ -273,13 +273,13 @@ export default function EmployerCandidateList() {
         return <div className="fixed inset-0 z-[70] flex items-center justify-center bg-slate-950/70 p-4 backdrop-blur-sm" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setActiveCandidateId(null); }}>
           <section role="dialog" aria-modal="true" aria-labelledby="candidate-report-title" className="relative w-full max-w-lg rounded-2xl bg-white p-6 text-slate-800 shadow-2xl sm:p-8">
             <button type="button" onClick={() => setActiveCandidateId(null)} aria-label="Close candidate report" className="absolute right-4 top-4 rounded-full p-2 text-slate-500 hover:bg-slate-100 hover:text-slate-900"><X className="h-5 w-5" /></button>
-            <p className="text-xs font-bold uppercase tracking-[.14em] text-blue-700">SkillKwiz · Demo report</p>
+            <p className="text-xs font-bold uppercase tracking-[.14em] text-blue-700">SkillKwiz Â· Demo report</p>
             <h2 id="candidate-report-title" className="mt-2 text-2xl font-bold text-[#123e78]">{candidate.name}</h2>
-            <p className="mt-1 text-sm text-slate-500">{candidate.company} · {candidate.location}</p>
+            <p className="mt-1 text-sm text-slate-500">{candidate.company} Â· {candidate.location}</p>
             <div className="mt-6 rounded-xl bg-blue-50 p-5"><p className="text-sm font-medium text-slate-600">Percentile score</p><p className="mt-1 text-4xl font-bold text-[#123e78]">{candidate.percentile}<span className="ml-1 text-base font-semibold text-slate-500">th</span></p></div>
             <div className="mt-5"><p className="text-sm font-semibold text-slate-800">Skills assessed</p><div className="mt-2 flex flex-wrap gap-2">{candidate.skills.map((skill) => <span key={skill} className="rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700">{skill}</span>)}</div></div>
             <p className="mt-5 text-xs leading-5 text-slate-500">This is a sample report using the candidate information displayed in this demo.</p>
-            <div className="mt-6 flex flex-col-reverse gap-3 sm:flex-row sm:justify-end"><button type="button" onClick={() => setActiveCandidateId(null)} className="rounded-xl border border-slate-300 px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50">Close</button><button type="button" onClick={downloadReport} className="inline-flex items-center justify-center gap-2 rounded-xl bg-blue-700 px-4 py-2.5 text-sm font-semibold text-white hover:bg-blue-800"><Download className="h-4 w-4" />Download sample PDF report</button></div>
+            <div className="mt-6 flex flex-col-reverse gap-3 sm:flex-row sm:justify-end"><button type="button" onClick={() => setActiveCandidateId(null)} className="rounded-xl border border-slate-300 px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-50">Close</button><button type="button" onClick={downloadReport} className="inline-flex items-center justify-center gap-2 rounded-xl bg-blue-700 px-4 py-2.5 text-sm font-semibold text-slate-800 hover:bg-blue-800"><Download className="h-4 w-4" />Download sample PDF report</button></div>
           </section>
         </div>;
       })()}
