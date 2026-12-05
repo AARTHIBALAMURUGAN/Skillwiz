@@ -1,7 +1,7 @@
 ﻿"use client";
 
 import { useState, type FormEvent } from "react";
-import { Info, Calendar, Clock, CheckCircle, Download } from "lucide-react";
+import { Info, CheckCircle, Download } from "lucide-react";
 import { createTextPdf } from "@/lib/pdf";
 
 const companies = ["Microsoft", "Google", "Amazon", "Facebook"];
@@ -70,7 +70,7 @@ export default function ScheduleAssessment() {
         <div className="mx-auto mt-7 grid max-w-lg gap-3 rounded-2xl border border-slate-100 bg-slate-50 p-5 text-left text-sm sm:grid-cols-2">
           <p><span className="block text-slate-500">Center</span><strong>{submittedDetails.centreName}</strong></p>
           <p><span className="block text-slate-500">Location</span><strong>{submittedDetails.country}, {submittedDetails.postalCode}</strong></p>
-          <p><span className="block text-slate-500">Appointment</span><strong>{submittedDetails.date} Â· {submittedDetails.time}</strong></p>
+          <p><span className="block text-slate-500">Appointment</span><strong>{submittedDetails.date} at {submittedDetails.time}</strong></p>
           <p><span className="block text-slate-500">Center type</span><strong>{submittedDetails.centre}</strong></p>
         </div>
         <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
@@ -102,8 +102,8 @@ export default function ScheduleAssessment() {
         </div>
         <label className="block text-sm font-medium">Center address<textarea name="centreAddress" required rows={2} placeholder="Street address and area" className="mt-1.5 w-full resize-y rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none placeholder:text-slate-400 focus:ring-2 focus:ring-blue-300" /></label>
         <div className="grid gap-5 sm:grid-cols-2">
-          <label className="text-sm font-medium">Preferred date<span className="relative mt-1.5 block"><input name="date" type="date" required className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none focus:ring-2 focus:ring-blue-300" /><Calendar className="pointer-events-none absolute right-4 top-3 h-5 w-5 text-slate-500" /></span></label>
-          <label className="text-sm font-medium">Preferred time<span className="relative mt-1.5 block"><input name="time" type="time" required className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none focus:ring-2 focus:ring-blue-300" /><Clock className="pointer-events-none absolute right-4 top-3 h-5 w-5 text-slate-500" /></span></label>
+          <label className="text-sm font-medium">Preferred date<input name="date" type="date" required className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none focus:ring-2 focus:ring-blue-300" /></label>
+          <label className="text-sm font-medium">Preferred time<input name="time" type="time" required className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none focus:ring-2 focus:ring-blue-300" /></label>
         </div>
         <button type="submit" className="w-full rounded-xl bg-gradient-to-r from-[#f73e5d] to-[#dd2d4c] px-6 py-3.5 font-semibold text-white shadow-lg transition hover:-translate-y-0.5 hover:brightness-110">Submit center details</button>
       </form>

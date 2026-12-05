@@ -93,7 +93,7 @@ export default function ServicesPage() {
 
               {/* Content Panel */}
               {userType === "employee" ? (
-                <div className="service-panel rounded-[2rem] border border-slate-200 bg-white p-6 shadow-xl sm:p-10">
+                <div className={employeeScreen === "assessment" && !employeeRegistrationSuccess ? "mx-auto max-w-4xl" : "service-panel rounded-[2rem] border border-slate-200 bg-white p-6 shadow-xl sm:p-10"}>
                   {employeeRegistrationSuccess ? (
                     <SuccessMessage
                       title="Registration Successful!"
