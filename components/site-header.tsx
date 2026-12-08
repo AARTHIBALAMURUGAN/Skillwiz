@@ -21,7 +21,7 @@ export default function SiteHeader() {
     <header className="fixed inset-x-0 top-0 z-50 px-0 pt-0 sm:px-6 sm:pt-3">
       <nav className="relative mx-auto flex max-w-6xl items-center justify-between rounded-none rounded-b-[2rem] border border-white/10 bg-[#376395] px-5 py-5 text-white shadow-lg shadow-slate-950/15 backdrop-blur-md sm:rounded-2xl sm:px-4 sm:py-2.5 md:bg-[#07366f]/95 md:px-6">
         <Link href="/" aria-label="SkillKwiz home" className="flex shrink-0 items-center rounded-sm bg-white p-0">
-          <Image src="/skillkwiz-logo.svg" alt="SkillKwiz. How much do you know?" width={500} height={125} priority className="h-auto w-[min(292px,calc(100vw-100px))] object-contain sm:w-[250px]" />
+          <Image src="/skillkwiz-logo.svg" alt="SkillKwiz. How much do you know?" width={500} height={125} priority className="h-auto w-[min(190px,calc(100vw-112px))] object-contain sm:w-[230px] md:w-[250px]" />
         </Link>
 
         <div className="hidden items-center gap-1 md:flex">
