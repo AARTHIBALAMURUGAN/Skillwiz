@@ -18,11 +18,10 @@ export default function SiteHeader() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-6">
-      <nav className="relative mx-auto flex max-w-6xl items-center justify-between rounded-2xl border border-white/10 bg-[#07366f]/95 px-4 py-2.5 text-white shadow-lg shadow-slate-950/15 backdrop-blur-md md:px-6">
-        <Link href="/" aria-label="SkillKwiz home" className="flex shrink-0 items-center gap-2.5">
-          <Image src="/images/logo.png" alt="" width={48} height={48} priority className="h-10 w-10 object-contain sm:h-11 sm:w-11" />
-          <span className="text-lg font-bold tracking-tight sm:text-xl">Skill<span className="text-[#f6c648]">Kwiz</span></span>
+    <header className="fixed inset-x-0 top-0 z-50 px-0 pt-0 sm:px-6 sm:pt-3">
+      <nav className="relative mx-auto flex max-w-6xl items-center justify-between rounded-none rounded-b-[2rem] border border-white/10 bg-[#376395] px-5 py-5 text-white shadow-lg shadow-slate-950/15 backdrop-blur-md sm:rounded-2xl sm:px-4 sm:py-2.5 md:bg-[#07366f]/95 md:px-6">
+        <Link href="/" aria-label="SkillKwiz home" className="flex shrink-0 items-center rounded-sm bg-white p-0">
+          <Image src="/skillkwiz-logo.svg" alt="SkillKwiz. How much do you know?" width={500} height={125} priority className="h-auto w-[min(292px,calc(100vw-100px))] object-contain sm:w-[250px]" />
         </Link>
 
         <div className="hidden items-center gap-1 md:flex">
